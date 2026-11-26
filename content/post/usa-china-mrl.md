@@ -282,7 +282,7 @@ China watch 112 pesticdes while in the US there are 36, while most of them have 
 
 Only three items needs your big attention as there are significant differences in comparision, for example Etofenprox (US 5 ppm, China 50 ppm), Tolfenpyrad (US 30 ppm, China 50 ppm), and Dicofol (US 50 ppm, China 0.01 ppm and already banned).
 
-So we could say without accurate words, if the tea can meet Chinese standard then it should be ok to import into USA.
+So we could say without accurate words, **if the tea can meet Chinese standard then it should be ok to import into USA.**
 
 ---
 
