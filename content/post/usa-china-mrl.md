@@ -1,5 +1,5 @@
 ---
-Title: "China vs USA on Comparing pesticide residues mrl of China with USA"
+Title: "USA vs China pesticide residues mrl"
 Date: 2026-11-17
 ---
 
