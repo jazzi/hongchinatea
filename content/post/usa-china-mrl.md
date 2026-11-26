@@ -145,6 +145,7 @@ The following comparison is based on all 112 tea residue limits in GB 2763—202
 |Ethion|Not Registered for ANY use in USA|
 |Tetradifon|Not Registered for ANY use in USA|
 |Triazophos|Not Registered for ANY use in USA|
+
 **THESE CHEMICALS SHOULD NOT BE USED ON ANY TEA PRODUCT BOUND FOR USA**
 
 ## List of Prohibited and Restricted Pesticides in China
@@ -187,11 +188,6 @@ According to the "Law of the People's Republic of China on Quality and Safety of
 ---
 **Department of Agricultural Product Quality and Safety Supervision, Ministry of Agriculture and Rural Affairs — Issued in 2026**
 
-以下是上一次回答的英文翻译。根据你的要求，列表中的中文部分（包括表头和农药中文名、备注等）保持原样，未作翻译。
-
-***
-
-The following data is organized based on the "美标项目.xlsx" file. The "Test code" column has been removed, a "序号" column has been added, and a "China MRL" column has been added after the original "MRL" column (now labeled as US MRL for distinction). The data has been strictly matched against the 112-item tea list in GB 2763—2026 you provided earlier.
 
 ## USA Pesticide Residues Limits MRL
 
@@ -238,7 +234,7 @@ The following data is organized based on the "美标项目.xlsx" file. The "Test
 1. **“*(未单列)*”**: Item 1 (Abamectin) is not directly listed in the 112-item tea list of GB 2763, but "甲氨基阿维菌素苯甲酸盐" (Emamectin benzoate, limit 0.5 mg/kg) is listed. They are different compounds.
 2. **“*(未列出)*”**: Indicates that the pesticide does not appear in the 112-item tea list images of GB 2763—2026 you provided earlier (in export business, this means there is no positive list requirement by Chinese authorities for its residue in tea. However, note that some pesticides, such as 硫丹 and 三氯杀螨醇, are classified as prohibited or restricted pesticides in China, and must not be used even without a limit).
 3. **Unit**: The limit values for both China and the U.S. have been unified as **mg/kg** (i.e., ppm).
-4. **Significant Differences in Comparison**: For example, **醚菊酯** (US 5 ppm, China 50 ppm), **唑虫酰胺** (US 30 ppm, China 50 ppm), and **三氯杀螨醇** (US 50 ppm, China 0.01 ppm and already banned) require special attention during export to the U.S. and domestic compliance screening.
+4. **Significant Differences in Comparison**: For example, **醚菊酯Etofenprox** (US 5 ppm, China 50 ppm), **唑虫酰胺Tolfenpyrad** (US 30 ppm, China 50 ppm), and **三氯杀螨醇Dicofol** (US 50 ppm, China 0.01 ppm and already banned) require special attention during export to the U.S. and domestic compliance screening.
 
 ## Frequently Asked Questions (FAQ)
 
