@@ -1,5 +1,5 @@
 ---
-Title: "Comparing pesticide residues mrl of China with USA"
+Title: "China vs USA on Comparing pesticide residues mrl of China with USA"
 Date: 2026-11-17
 ---
 
@@ -280,7 +280,7 @@ The pesticides banned in US are also banned in China.
 
 China watch 112 pesticdes while in the US there are 36, while most of them have the same MRL, there are still some differences we need to take a look, for example, Dicofol is allowed to be used in the USA (MRL 50ppm) but banned in China.
 
-Only three items needs your big attention as there are significant differences in comparision, for example Etofenprox (US 5 ppm, China 50 ppm), Tolfenpyrad (US 30 ppm, China 50 ppm), and Dicofol (US 50 ppm, China 0.01 ppm and already banned).
+Only four items needs your big attention as there are significant differences in comparision, for example Etofenprox (US 5 ppm, China 50 ppm), Tolfenpyrad (US 30 ppm, China 50 ppm), and Dicofol (US 50 ppm, China 0.01 ppm and already banned), also Tolfenpyrad (US 30 ppm, China 50 ppm).
 
 So we could say without accurate words, **if the tea can meet Chinese standard then it should be ok to import into USA.**
 
