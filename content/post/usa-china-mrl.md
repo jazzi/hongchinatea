@@ -16,7 +16,7 @@ The following comparison is based on all 112 tea residue limits in GB 2763—202
 | 5 | 吡蚜酮 | Pymetrozine | 2 | |
 | 6 | 吡唑醚菌酯 | Pyraclostrobin | 10 | |
 | 7 | 丙溴磷 | Profenofos | 0.5 | |
-| 8 | 草铵膦 | Glufosinate-ammonium | 0.5 | |
+| 8 | 草铵膦 | Glufosinate-ammonium | 0.5 | 0.5 |
 | 9 | 草甘膦 | Glyphosate | 1 | 1.0 (Tea, dried); 7.0 (Tea, instant) |
 | 10 | 虫螨腈 | Chlorfenapyr | 20 | 70（Tea, dried） |
 | 11 | 除虫脲 | Diflubenzuron | 20 | |
@@ -34,7 +34,7 @@ The following comparison is based on all 112 tea residue limits in GB 2763—202
 | 23 | 氟啶虫酰胺 | Flonicamid | 15 | 40（No US registration） |
 | 24 | 氟氯氰菊酯和高效氟氯氰菊酯 | Cyfluthrin and beta-cyfluthrin | 1 | |
 | 25 | 氟氰戊菊酯 | Flucythrinate | 20 | |
-| 26 | 甲氨基阿维菌素苯甲酸盐 | Emamectin benzoate | 0.5 | |
+| 26 | 甲氨基阿维菌素苯甲酸盐 | Emamectin benzoate | 0.5 | 0.5 |
 | 27 | 甲胺磷 | Methamidophos | 0.05 | |
 | 28 | 甲拌磷 | Phorate | 0.01 | |
 | 29 | 甲基对硫磷 | Parathion-methyl | 0.02 | |
@@ -63,7 +63,7 @@ The following comparison is based on all 112 tea residue limits in GB 2763—202
 | 52 | 噻虫胺 | Clothianidin | 10 | 70 |
 | 53 | 噻虫啉 | Thiacloprid | 10 | 20 |
 | 54 | 噻虫嗪 | Thiamethoxam | 10 | |
-| 55 | 噻螨酮 | Hexythiazox | 15 | |
+| 55 | 噻螨酮 | Hexythiazox | 15 | 15 |
 | 56 | 噻嗪酮 | Buprofezin | 10 | 20 |
 | 57 | 杀螟丹 | Cartap | 20 | |
 | 58 | 杀螟硫磷 | Fenitrothion | 0.5 | |
@@ -189,11 +189,7 @@ According to the "Law of the People's Republic of China on Quality and Safety of
 **Department of Agricultural Product Quality and Safety Supervision, Ministry of Agriculture and Rural Affairs — Issued in 2026**
 
 
-## USA Pesticide Residues Limits MRL
-
-| 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | Unit |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* | mg/kg |
+## USA Pesticide Residues Limits MRL | 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | Unit | | :--- | :--- | :--- | :--- | :--- | :--- | | 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* | mg/kg |
 | 2 | 啶虫脒 | Acetamiprid | 50 | 10 | mg/kg |
 | 3 | 嘧菌酯 | Azoxystrobin | 20 | *(未列出)* | mg/kg |
 | 4 | 联苯菊酯 | Bifenthrin | 30 | 5 | mg/kg |
@@ -229,6 +225,18 @@ According to the "Law of the People's Republic of China on Quality and Safety of
 | 34 | 唑虫酰胺 | Tolfenpyrad | 30 | 50 | mg/kg |
 | 35 | 肟菌酯 | Trifloxystrobin | 5 | *(未列出)* | mg/kg |
 | 36 | 敌敌畏 | Dichlorvos | 0.5 | *(未列出)* | mg/kg |
+| 37 | 吡氟丁胺 | Pyflubumide | 80 | *(未列出)* | mg/kg |
+| 38 | 氟噁唑酰胺 | Fluxametamide | 5 | *(未列出)*  | mg/kg |
+| 39 | 环溴虫酰胺 | Cyclaniliprole | 50 | *(未列出)* | mg/kg |
+| 40 | 氟乐灵 | Trifluralin    | 0.05 | *(未列出)*   | mg/kg |
+| 41 | 吡啶喹唑啉 | Pyrifluquinazon | 20 | *(未列出)*  | mg/kg |
+| 42 | 甲氨基阿维菌素 | Emamectin      | 0.5 | 0.5       | mg/kg |
+| 43 | 草铵膦 | Glufosinate    | 0.5 | 0.5      | mg/kg |
+| 44 | 啶酰菌胺 | Boscalid       | 70  | *(未列出)*  | mg/kg |
+| 45 | 春雷霉素 | Kasugamycin    | 3   | *(未列出)*  | mg/kg |
+| 46 | 二甲四氯 | MCPA           | 0.3 | *(未列出)*  | mg/kg |
+| 47 | 四唑虫酰胺 | Tetraniliprole | 80  | *(未列出)* | mg/kg |
+| 48 | 噻螨酮 | Hexythiazox    | 15  |  15      | mg/kg |
 
 ### Data Notes:
 1. **“*(未单列)*”**: Item 1 (Abamectin) is not directly listed in the 112-item tea list of GB 2763, but "甲氨基阿维菌素苯甲酸盐" (Emamectin benzoate, limit 0.5 mg/kg) is listed. They are different compounds.
@@ -278,7 +286,7 @@ Therefore, the coexistence of "prohibition" and "residue limits" precisely refle
 
 The pesticides banned in US are also banned in China.
 
-China watch 112 pesticdes while in the US there are 36, while most of them have the same MRL, there are still some differences we need to take a look, for example, Dicofol is allowed to be used in the USA (MRL 50ppm) but banned in China.
+China watch 112 pesticdes while in the US there are 48, while most of them have the same MRL, there are still some differences we need to take a look, for example, Dicofol is allowed to be used in the USA (MRL 50ppm) but banned in China.
 
 Only four items needs your big attention as there are significant differences in comparision, for example Etofenprox (US 5 ppm, China 50 ppm), Tolfenpyrad (US 30 ppm, China 50 ppm), and Dicofol (US 50 ppm, China 0.01 ppm and already banned), also Tolfenpyrad (US 30 ppm, China 50 ppm).
 
