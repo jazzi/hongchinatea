@@ -191,56 +191,56 @@ According to the "Law of the People's Republic of China on Quality and Safety of
 
 ## USA Pesticide Residues Limits MRL 
 
-| 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | Unit | 
-| :--- | :--- | :--- | :--- | :--- | :--- | 
-| 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* | mg/kg |
-| 2 | 啶虫脒 | Acetamiprid | 50 | 10 | mg/kg |
-| 3 | 嘧菌酯 | Azoxystrobin | 20 | *(未列出)* | mg/kg |
-| 4 | 联苯菊酯 | Bifenthrin | 30 | 5 | mg/kg |
-| 5 | 噻嗪酮 | Buprofezin | 20 | 10 | mg/kg |
-| 6 | 唑草酮 | Carfentrazone-ethyl | 0.1 | *(未列出)* | mg/kg |
-| 7 | 氯虫苯甲酰胺 | Chlorantraniliprole | 50 | *(未列出)* | mg/kg |
-| 8 | 溴虫腈 / 虫螨腈 | Chlorfenapyr | 70 | 20 | mg/kg |
-| 9 | 噻虫胺 | Clothianidin | 70 | 10 | mg/kg |
-| 10 | 溴氰虫酰胺 | Cyantraniliprole | 30 | *(未列出)* | mg/kg |
-| 11 | 丁氟螨酯 | Cyflumetofen | 40 | *(未列出)* | mg/kg |
-| 12 | 三氯杀螨醇（总量） | Dicofol (Total) | 50 | 0.01 | mg/kg |
-| 13 | 苯醚甲环唑 | Difenoconazole | 15 | 10 | mg/kg |
-| 14 | 呋虫胺 | Dinotefuran | 50 | 20 | mg/kg |
-| 15 | 乙虫腈 | Ethiprole | 30 | *(未列出)* | mg/kg |
-| 16 | 醚菊酯 | Etofenprox | 5 | 50 | mg/kg |
-| 17 | 依杀螨 / 乙螨唑 | Etoxazole | 15 | 15 | mg/kg |
-| 18 | 喹螨醚 | Fenazaquin | 9 | 15 | mg/kg |
-| 19 | 腈苯唑 | Fenbuconazole | 30 | *(未列出)* | mg/kg |
-| 20 | 甲氰菊酯 | Fenpropathrin | 2 | 5 | mg/kg |
-| 21 | 唑螨酯 | Fenpyroximate | 20 | 8 | mg/kg |
-| 22 | 氟啶虫酰胺 | Flonicamid | 40 | 15 | mg/kg |
-| 23 | 氟啶胺 | Fluazinam | 6 | *(未列出)* | mg/kg |
-| 24 | 氟虫双酰胺 | Flubendiamide | 50 | *(未列出)* | mg/kg |
-| 25 | 草甘膦 | Glyphosate | 1 | 1 | mg/kg |
-| 26 | 甲氧虫酰肼 | Methoxyfenozide | 20 | *(未列出)* | mg/kg |
-| 27 | 炔螨特 | Propargite | 10 | *(未列出)* | mg/kg |
-| 28 | 丙环唑 | Propiconazole | 4 | *(未列出)* | mg/kg |
-| 29 | 吡丙醚 | Pyriproxyfen | 15 | *(未列出)* | mg/kg |
-| 30 | 乙基多杀菌素 | Spinetoram | 70 | *(未列出)* | mg/kg |
-| 31 | 多杀霉素 | Spinosad | 2 | *(未列出)* | mg/kg |
-| 32 | 螺甲螨酯 | Spiromesifen | 40 | *(未列出)* | mg/kg |
-| 33 | 噻虫嗪 | Thiamethoxam | 20 | 10 | mg/kg |
-| 34 | 唑虫酰胺 | Tolfenpyrad | 30 | 50 | mg/kg |
-| 35 | 肟菌酯 | Trifloxystrobin | 5 | *(未列出)* | mg/kg |
-| 36 | 敌敌畏 | Dichlorvos | 0.5 | *(未列出)* | mg/kg |
-| 37 | 吡氟丁胺 | Pyflubumide | 80 | *(未列出)* | mg/kg |
-| 38 | 氟噁唑酰胺 | Fluxametamide | 5 | *(未列出)*  | mg/kg |
-| 39 | 环溴虫酰胺 | Cyclaniliprole | 50 | *(未列出)* | mg/kg |
-| 40 | 氟乐灵 | Trifluralin    | 0.05 | *(未列出)*   | mg/kg |
-| 41 | 吡啶喹唑啉 | Pyrifluquinazon | 20 | *(未列出)*  | mg/kg |
-| 42 | 甲氨基阿维菌素 | Emamectin      | 0.5 | 0.5       | mg/kg |
-| 43 | 草铵膦 | Glufosinate    | 0.5 | 0.5      | mg/kg |
-| 44 | 啶酰菌胺 | Boscalid       | 70  | *(未列出)*  | mg/kg |
-| 45 | 春雷霉素 | Kasugamycin    | 3   | *(未列出)*  | mg/kg |
-| 46 | 二甲四氯 | MCPA           | 0.3 | *(未列出)*  | mg/kg |
-| 47 | 四唑虫酰胺 | Tetraniliprole | 80  | *(未列出)* | mg/kg |
-| 48 | 噻螨酮 | Hexythiazox    | 15  |  15      | mg/kg |
+| 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | 
+| :--- | :--- | :--- | :--- | :--- | 
+| 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* |
+| 2 | 啶虫脒 | Acetamiprid | 50 | 10 |
+| 3 | 嘧菌酯 | Azoxystrobin | 20 | *(未列出)* |
+| 4 | 联苯菊酯 | Bifenthrin | 30 | 5 |
+| 5 | 噻嗪酮 | Buprofezin | 20 | 10 |
+| 6 | 唑草酮 | Carfentrazone-ethyl | 0.1 | *(未列出)* |
+| 7 | 氯虫苯甲酰胺 | Chlorantraniliprole | 50 | *(未列出)* |
+| 8 | 溴虫腈 / 虫螨腈 | Chlorfenapyr | 70 | 20 |
+| 9 | 噻虫胺 | Clothianidin | 70 | 10 | 
+| 10 | 溴氰虫酰胺 | Cyantraniliprole | 30 | *(未列出)* |
+| 11 | 丁氟螨酯 | Cyflumetofen | 40 | *(未列出)* | 
+| 12 | 三氯杀螨醇（总量） | Dicofol (Total) | 50 | 0.01 |
+| 13 | 苯醚甲环唑 | Difenoconazole | 15 | 10 | 
+| 14 | 呋虫胺 | Dinotefuran | 50 | 20 | 
+| 15 | 乙虫腈 | Ethiprole | 30 | *(未列出)* |
+| 16 | 醚菊酯 | Etofenprox | 5 | 50 | 
+| 17 | 依杀螨 / 乙螨唑 | Etoxazole | 15 | 15 |
+| 18 | 喹螨醚 | Fenazaquin | 9 | 15 | 
+| 19 | 腈苯唑 | Fenbuconazole | 30 | *(未列出)* |
+| 20 | 甲氰菊酯 | Fenpropathrin | 2 | 5 | 
+| 21 | 唑螨酯 | Fenpyroximate | 20 | 8 | 
+| 22 | 氟啶虫酰胺 | Flonicamid | 40 | 15 |
+| 23 | 氟啶胺 | Fluazinam | 6 | *(未列出)* |
+| 24 | 氟虫双酰胺 | Flubendiamide | 50 | *(未列出)* |
+| 25 | 草甘膦 | Glyphosate | 1 | 1 | 
+| 26 | 甲氧虫酰肼 | Methoxyfenozide | 20 | *(未列出)* |
+| 27 | 炔螨特 | Propargite | 10 | *(未列出)* | 
+| 28 | 丙环唑 | Propiconazole | 4 | *(未列出)* |
+| 29 | 吡丙醚 | Pyriproxyfen | 15 | *(未列出)* |
+| 30 | 乙基多杀菌素 | Spinetoram | 70 | *(未列出)* | 
+| 31 | 多杀霉素 | Spinosad | 2 | *(未列出)* | 
+| 32 | 螺甲螨酯 | Spiromesifen | 40 | *(未列出)* |
+| 33 | 噻虫嗪 | Thiamethoxam | 20 | 10 | 
+| 34 | 唑虫酰胺 | Tolfenpyrad | 30 | 50 |
+| 35 | 肟菌酯 | Trifloxystrobin | 5 | *(未列出)* |
+| 36 | 敌敌畏 | Dichlorvos | 0.5 | *(未列出)* | 
+| 37 | 吡氟丁胺 | Pyflubumide | 80 | *(未列出)* | 
+| 38 | 氟噁唑酰胺 | Fluxametamide | 5 | *(未列出)*  | 
+| 39 | 环溴虫酰胺 | Cyclaniliprole | 50 | *(未列出)* | 
+| 40 | 氟乐灵 | Trifluralin    | 0.05 | *(未列出)*   | 
+| 41 | 吡啶喹唑啉 | Pyrifluquinazon | 20 | *(未列出)*  | 
+| 42 | 甲氨基阿维菌素 | Emamectin      | 0.5 | 0.5       | 
+| 43 | 草铵膦 | Glufosinate    | 0.5 | 0.5      | 
+| 44 | 啶酰菌胺 | Boscalid       | 70  | *(未列出)*  |
+| 45 | 春雷霉素 | Kasugamycin    | 3   | *(未列出)*  |
+| 46 | 二甲四氯 | MCPA           | 0.3 | *(未列出)*  |
+| 47 | 四唑虫酰胺 | Tetraniliprole | 80  | *(未列出)* |
+| 48 | 噻螨酮 | Hexythiazox    | 15  |  15      | 
 
 ### Data Notes:
 1. **“*(未单列)*”**: Item 1 (Abamectin) is not directly listed in the 112-item tea list of GB 2763, but "甲氨基阿维菌素苯甲酸盐" (Emamectin benzoate, limit 0.5 mg/kg) is listed. They are different compounds.
