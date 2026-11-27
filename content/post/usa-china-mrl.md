@@ -189,7 +189,11 @@ According to the "Law of the People's Republic of China on Quality and Safety of
 **Department of Agricultural Product Quality and Safety Supervision, Ministry of Agriculture and Rural Affairs — Issued in 2026**
 
 
-## USA Pesticide Residues Limits MRL | 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | Unit | | :--- | :--- | :--- | :--- | :--- | :--- | | 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* | mg/kg |
+## USA Pesticide Residues Limits MRL 
+
+| 序号 | Parameter Request (CN) | Parameter Request (EN) | US MRL (mg/kg) | China MRL (mg/kg) | Unit | 
+| :--- | :--- | :--- | :--- | :--- | :--- | 
+| 1 | 阿维菌素（总量） | Abamectin (Total) | 1 | *(未单列)* | mg/kg |
 | 2 | 啶虫脒 | Acetamiprid | 50 | 10 | mg/kg |
 | 3 | 嘧菌酯 | Azoxystrobin | 20 | *(未列出)* | mg/kg |
 | 4 | 联苯菊酯 | Bifenthrin | 30 | 5 | mg/kg |
